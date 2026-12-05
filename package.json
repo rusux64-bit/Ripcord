@@ -46,7 +46,7 @@
     "ffmpeg-static@5.3.0": true
   },
   "devDependencies": {
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0"
   }
 }
